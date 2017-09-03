@@ -3,6 +3,7 @@ All peforth words have their help message.
     : hi  ( -- ) // The hello world! command
         ." Hello World!!" cr ;
         /// if help message is not enough then use /// leading lines to add comments.
+        /// Both // and /// leading messages go to the last word.
 
 The first stack diagram and the // leading comment line become help messages.
 
@@ -11,7 +12,7 @@ The first stack diagram and the // leading comment line become help messages.
     OK help hi
     ( -- ) The hello world! command
         if help message is not enough then use one or more /// leading lines to add comments.
-        Both // and /// leading messages goes to the last word.
+        Both // and /// leading messages go to the last word.
 
 'see' command to see a word's source code and other details.
 
