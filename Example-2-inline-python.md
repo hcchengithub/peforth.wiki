@@ -1,7 +1,7 @@
 # code ... end-code 
 peforth like eforth attempts to use very basic words to build the entire forth system. Actually, peforth is started with only two words 'code' and 'end-code'. 
 
-To define a code word, we press Ctrl-D to make the Windows DOS box environment to accept multiple lines at once as the input then type in the example and at the end drop another Ctrl-D to terminate the multiple-line input.
+To define a code word, we press Ctrl-D to make the Windows DOS box environment to accept multiple lines at once then type in the example and at the end drop another Ctrl-D to terminate the multiple-line input.
 
     OK ^D
     code hello
