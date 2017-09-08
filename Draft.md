@@ -223,10 +223,10 @@ from DOS environment variable PROCESSOR_IDENTIFIER:
     Intel64 Family 6 Model 142 Stepping 9, GenuineIntel  
     OK
 
-So py> and py: are short form of \<py>...\</pyV> and \<py>...\</py> respectively.
+So ```py>``` and ```py:``` are short form of ```<py>...</pyV>``` and ```<py>...</py>``` respectively.
     
 
-Click above [Wiki] to read usage examples.
+Visit this project's [Wiki](https://github.com/hcchengithub/peforth/wiki) for more examples.
 
 FigTaiwan H.C. Chen<br>
 hcchen_1471@hotmail.com<br>
