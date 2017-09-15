@@ -200,11 +200,11 @@ become FORTH values. Let's see:
     activation_function out_size in_size inputs tf
     OK
     
-Note many new words appeared from "outputs" ... to "inputs tf". The last
+Note！ many new words appeared from "outputs" ... to "inputs tf" in the above words listing. The last
 "tf" has actually triggered a "reDef tf" warning to which you may have noticed. 
 That indicates the TensorFlow module is seen in add_layer() function too. 
 As the teacher, Morvan, has told us in his previous lessons, we need a TensorFlow 
-Session to see a object. So do we create it like this:
+Session to see an object. So do we create it like this:
     
     tf :> Session() value sess // ( -- obj ) A TensorFlow session object
 
@@ -214,11 +214,10 @@ either, just do what teacher said:
     sess :> run(v('tf').global_variables_initializer()) tib. \ ==> None (<class 'NoneType'>)
 
 Here, ```tib.``` command is like ``` . cr ``` but it prints the entire 
-command line and shows the type of the return value, good for studying.
-``` v('tf') ``` is the way to access the FORTH value 'rf' within python
-code. Another way to do the samething is like this:
+command line and shows the type of the returned value, good for studying.
+``` v('tf') ``` is the way to access the FORTH value 'tf' within python
+code. An equivalent way to do the same thing is like this:
     
-    OK tf sess :> run(pop().global_variables_initializer()) tib.
     tf sess :> run(pop().global_variables_initializer()) tib. \ ==> None (<class 'NoneType'>)
     OK    
 
@@ -253,5 +252,5 @@ local variables in the add_layer() function:
 Due to FORTH programming language's simplicity in syntacs and the freedom it brings,
 I enjoy doing the exercises with peforth when studying TensorFlow or even python itself.
 
-May the FORTH be with you, and 
-Happy programming !
+May the FORTH be with you, and <br>
+### Happy programming !
