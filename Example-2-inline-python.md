@@ -136,4 +136,48 @@ that followed with a statement without space to get CPU information from DOS env
 
 So py> and py: are short form of \<py>...\</pyV> and \<py>...\</py> respectively.
 
+# :: and :> execute a function object 
+
+This example gives the python function 'print' a FORTH variable name 'show-msg' and we can see that the value of 'show-msg' is exactly the same as the 'print' function object.
+
+    OK py> print value show-msg // ( -- func ) A function object that prints things
+    OK show-msg py> pop()==print . cr
+    True
+    OK    
+
+To execute a function, we use peforth commands ":>" or "::" for functions that return or not return a value:
+
+    OK py> print :: ("hi")
+    hi
+    
+    OK py: print("hi")  \ this is the form you used to see
+    hi
+    
+    OK py> print value my-greeting \ store the function object to a FORTH value
+    OK my-greeting .
+    <built-in function print>
+    
+    OK my-greeting :: ('hi!!') \ execute the function object this way
+    hi!!
+
+Now, ":>" command is similar but it returns a value:
+
+    OK py> abs .
+    <built-in function abs>
+    
+    OK py> abs :> (-99) . cr
+    99
+
+There's another way to execute a function if there's no argument for the function,
+
+    OK py: pass   \ do nothing so the OK appears right next to this line
+    OK py: execute(print) \ print a CR so the OK appears after a blank line
+
+    OK
+
+This execute() function is defined in projectk.py as one of the project-k VM's basic functions among friends like pop(), push(), tick(), .. etc. Whereas :: and :> are defined in peforth.f for inline python code.
+
+
+
+
 
