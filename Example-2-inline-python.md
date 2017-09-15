@@ -174,7 +174,7 @@ Or to modify a cell of an array:
     [0, 7, 14, 9999999, 28, 35, 42, 49, 56, 63, 70, 77, 84, 91, 98]
 
 So, we can manipulate python things in FORTH way, this is the most beautiful benefit. 
-It comes with many other good things e.g. the annoying indent problem is moderated in \<py>...\</py> sections, if to name only one. 
+It comes with many other good things e.g. the annoying indent problem is moderated in \<py>...\</py> sections, if to mention only one of them. 
 
 
 
