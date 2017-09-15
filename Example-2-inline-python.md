@@ -87,44 +87,6 @@ This example defines a 'dos-dir' command to go out to DOS box, run the 'dir' DOS
                    4 Dir(s)  262,004,789,248 bytes free
     OK
 
-Again, use 'see' to view its source code:
-
-    OK see dos-dir
-    {
-        "__class__": "Word",
-        "__module__": "peforth.projectk",
-        "name": "dos-dir",
-        "xt": {
-            "__class__": "function",
-            "__module__": "peforth.projectk"
-        },
-        "immediate": false,
-        "help": "",
-        "comment": "",
-        "vid": "forth",
-        "wid": 242,
-        "type": "colon",
-        "private": false,
-        "cfa": 717
-    }
-    ------------ Definition in dictionary ------------
-    00717: def compyle_anonymous():
-        import os; os.system('dir') (<class 'function'>)
-      2           0 LOAD_CONST               1 (0)
-                  2 LOAD_CONST               0 (None)
-                  4 IMPORT_NAME              0 (os)
-                  6 STORE_FAST               0 (os)
-                  8 LOAD_FAST                0 (os)
-                 10 LOAD_ATTR                1 (system)
-                 12 LOAD_CONST               2 ('dir')
-                 14 CALL_FUNCTION            1
-                 16 POP_TOP
-                 18 LOAD_CONST               0 (None)
-                 20 RETURN_VALUE
-    00718: RET  (<class 'NoneType'>)
-    ------------ End of the difinition ---------------
-    OK
-
 Now we have seen \<py> ... \</py> brings in a block of python code that does not return value. While \<py> ... \</pyV> is to envelope a python statement that returns a value back to forth's top of the data stack. We'll use it's short form py>
 that followed with a statement without space to get CPU information from DOS environment variable PROCESSOR_IDENTIFIER:
 
@@ -134,7 +96,7 @@ that followed with a statement without space to get CPU information from DOS env
     Intel64 Family 6 Model 142 Stepping 9, GenuineIntel  
     OK
 
-So py> and py: are short form of \<py>...\</pyV> and \<py>...\</py> respectively.
+So py> and py: are short form of \<py>...\</pyV> and \<py>...\</py> respectively if the statement can be completed without any space in it.
 
 # :: and :> execute a function object 
 
@@ -177,7 +139,37 @@ There's another way to execute a function if there's no argument for the functio
 
 This execute() function is defined in projectk.py as one of the project-k VM's basic functions among friends like pop(), push(), tick(), .. etc. Whereas :: and :> are defined in peforth.f for inline python code.
 
+:: and :> are not only for executing a function object:
 
+    OK ' + :> xt . cr  \ "tick +" gets the Word object, ":> xt" gets the Word's "xt" attribute 
+    <function xt at 0x00000208831A0D08>
 
+    OK ' + :> xt.__doc__ . cr \ To view '+' command's low level source code
+    def xt(_me=None): ### + ###
+        push(pop(1)+pop())
+    OK    
 
+Now use :: to modify a FORTH Word object
+    
+    OK ' * :: name='multiply'  \ rename the '*' command with a different name
+    OK rescan-word-hash        \ Make peforth to refresh its word-hash
+    OK ' * . cr                \ now tick * gets 0, meaning 'not found'. Because it's name has been changed.
+    0
+    OK 8 8 multiply . cr       \ 
+    64
+    OK    
+
+Actually :: and :> are to do anything you do to an object. For example, to get a cell from an array:
+
+    OK py> [11,22,33] :> [2] . cr
+    33
+    OK
+
+Or to modify a cell of an array:
+    
+    OK <py> [ i for i in range(100) if i%7==0]</pyV> . cr
+    [0, 7, 14, 21, 28, 35, 42, 49, 56, 63, 70, 77, 84, 91, 98]
+
+    OK <py> [ i for i in range(100) if i%7==0]</pyV> dup :: [3]=9999999 . cr
+    [0, 7, 14, 9999999, 28, 35, 42, 49, 56, 63, 70, 77, 84, 91, 98]
 
