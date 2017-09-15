@@ -1,12 +1,12 @@
-Let's see how peforth assists learning a TensorFlow neural network lesson on YouTube.
-You don't need to watch it at the moment. I just let you know where is it.
+Let's see how peforth assists in learning a TensorFlow neural network lesson on YouTube.
+You don't need to watch it at the moment, I just let you know where it is.
 
 Tensorflow 10 example3 def add_layer() function (neural network tutorials)
 https://www.youtube.com/watch?v=Vu_lIJ_Yexk
 
 And its source code on GitHub,
 https://github.com/MorvanZhou/tutorials/blob/master/tensorflowTUT/tensorflow10_def_add_layer.py
-it's very short that we can show it all here:
+-- very short that we can show it all here:
 
     from __future__ import print_function
     import tensorflow as tf
@@ -20,10 +20,9 @@ it's very short that we can show it all here:
             outputs = activation_function(Wx_plus_b)
         return outputs
 
-It does almost nothing, only gets the tensorflow module and uses it to define
-a function. However, looking at the code I 
-can understand that Weights seems like a matrix initialized with random numbers. 
-I want to see whether I am correct eagerly, but nothing I can do. 
+It does nothing, only gets the tensorflow module and uses it to define
+a function. However, looking at the code I think Weights seems like a matrix initialized with random numbers. 
+I eagerly want to see whether I am correct, but nothing I can do. 
         
 Now with peforth, we can play a lot! Make a few modifications, like this:
     
@@ -44,10 +43,10 @@ Now with peforth, we can play a lot! Make a few modifications, like this:
     </py> \ #55 
 
 Those #11, #22, .. #55 marks indicate what are modified.
-If you have read previous peforth wiki pages then you have known <py>..</py> envelops
-pythin code when in peforth FORTH environment. 
-The only thing new is the function outport() which is called two times
-above both use locals() as the input argument. What outport() does is to convert
+If you have read previous peforth wiki pages then you have known \<py>..\</py> envelops
+python code when in peforth FORTH environment. 
+The only thing new is the function ``` outport() ``` which is called two times
+above both use locals() as the input argument. What ``` outport() ``` does is to convert
 the given python dict into FORTH variables. Lets play with it in prior further explanations. 
 
 Install peforth,
@@ -65,7 +64,7 @@ Run peforth
 Peforth supports multiple line input. Ctrl-C copy the above code, press Ctrl-D
 in peforth interpreter to open a multiple line input, press Ctrl-V to paste
 the code, then press the ending Ctrl-D, as shown below: (if Ctrl-V does not
-work then press Alt-Space > Edit > Paste or change your DOS Box settings)
+work then press Alt-Space > Edit > Paste instead, or change your DOS Box settings)
 
     p e f o r t h    v1.03
     source code http://github.com/hcchengithub/peforth
@@ -101,13 +100,12 @@ Now, let's see what happened
     OK
 
 See the last two FORTH words "add_layer" and "tf"? They are FORTH "value"s 
-created by the 
-line: 
+created by this line: 
 
     outport(locals()) #44
 
 At that time the tensorflow module "tf" and the function "add_layer" 
-were only local variables existing in the <py>..</py> section. And we have bring them
+were only local variables existing in the \<py>..\</py> python section. This line has brought them
 out to FORTH for our examinations. Let see them in some different view angles:
 
 Their default appearance, like normal python things, are to show what they are,
@@ -120,7 +118,7 @@ in fact their 'type':
     <function compyle_anonymous.<locals>.add_layer at 0x00000208831EFBF8>
     
 We can even see the 'help' of the function we defined! This is a python's 
-intrinsic featrue, good to you python!
+intrinsic feature:
 
     OK add_layer py: help(pop())
     Help on function add_layer in module peforth.projectk:
@@ -186,7 +184,7 @@ But we want to look deeper into the add_layer() function. If you have read
         \ in_size is 3
         \ out_size is 2
 
-Remember we added this line into the add_layer function?
+Remember? we have added this line into the add_layer function:
 
     outport(locals()) #33
 
