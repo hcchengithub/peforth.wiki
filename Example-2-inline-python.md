@@ -98,7 +98,7 @@ that followed with a statement without space to get CPU information from DOS env
 
 So py> and py: are short form of \<py>...\</pyV> and \<py>...\</py> respectively if the statement can be completed without any space in it.
 
-# :: and :> execute a function object 
+# :: and :> access an object 
 
 This example gives the python function 'print' a FORTH variable name 'show-msg' and we can see that the value of 'show-msg' is exactly the same as the 'print' function object.
 
