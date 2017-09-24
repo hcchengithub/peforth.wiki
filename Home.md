@@ -4,7 +4,7 @@ Welcome to the peforth wiki!
 
 [[Example-2 inline python]]
 
-[[Example-3 project-k forth kernel]]
+[Example-3 project-k forth kernel](https://github.com/hcchengithub/project-k/wiki/Play-with-the-forth-kernel-on-python)
 
 [[Example-4 Examine a Machine-Learning exercise]]
 
