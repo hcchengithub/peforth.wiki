@@ -1,6 +1,6 @@
 Welcome to the peforth wiki!
 
-[[Introduction]]
+[Introduction](https://github.com/hcchengithub/peforth)
 
 [[Example-1 Hello world!]]
 
