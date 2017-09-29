@@ -1,3 +1,4 @@
+If you want to view mnist handwritten digit images right away then please jump to the bottom of this article to do the copy-paste introduced there. Go go go, good luck!
 
 Most Machine Learning learners or Neuro Network, e.g. TensorFlow, learners must have heard about the [MNIST](  https://en.wikipedia.org/wiki/MNIST_database) dataset. I asume you are one of us and have also been asking "How to view the handwritten digits in the MNIST dataset?". This [Youtube video tutorial](https://www.youtube.com/channel/UCdyjiB5H8Pu7aDTNVXTTpcg) and its [source code](https://github.com/MorvanZhou/tutorials/blob/master/tensorflowTUT/tf16_classification/full_code.py) is one example among many other tutorials that use the MNIST dataset. To view images in MNIST, we copy a few lines out of the source code. 
 
@@ -6,8 +7,6 @@ Most Machine Learning learners or Neuro Network, e.g. TensorFlow, learners must 
     from tensorflow.examples.tutorials.mnist import input_data
     mnist = input_data.read_data_sets('MNIST_data', one_hot=True)
     ...snip...
-
-If you want to view mnist handwritten digit images right away then please jump to the bottom of this article to do the copy-paste introduced there. Good luck!
 
 Now let's start,
 
