@@ -1,1 +1,0 @@
-[An introduction to peforth](https://github.com/hcchengithub/peforth)
