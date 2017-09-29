@@ -8,4 +8,6 @@ Welcome to the peforth wiki!
 
 [[Example-4 Examine a Machine-Learning exercise]]
 
+[[Example-5 View MNIST handwritten digit images]]
+
 [[Draft]]
