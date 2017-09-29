@@ -7,6 +7,8 @@ Most Machine Learning learners or Neuro Network, e.g. TensorFlow, learners must 
     mnist = input_data.read_data_sets('MNIST_data', one_hot=True)
     ...snip...
 
+If you want to view mnist handwritten digit images right away then please jump to the bottom of this article to do the copy-paste introduced there. Good luck!
+
 Now let's start,
 
 ##### 1. Install peforth (see its [README.md](http://github.com/hcchengithub/peforth))
@@ -105,9 +107,9 @@ let's see #31 image of the test dataset and the #123 image of the validation dat
 
 ![fig5](https://github.com/hcchengithub/jeforth.3we/wiki/peforth/peforth-mnist-image-fig5.jpg)
 
+##### 9. Copy-paste, Just do it
 
-You can ignore all the explanations above and just follow the instructions to manually view any mnist images this way.
-Now try again viewing mnist images by copy-paste following lines all at once to python interpreter,
+You can ignore all the explanations above. Copy-paste following lines all at once to python interpreter to view 3 arbitrarily selected images
 
     import tensorflow as tf
     from tensorflow.examples.tutorials.mnist import input_data
