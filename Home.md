@@ -1,5 +1,7 @@
 Welcome to the peforth wiki!
 
+[[Introduction]]
+
 [[Example-1 Hello world!]]
 
 [[Example-2 inline python]]
@@ -10,4 +12,3 @@ Welcome to the peforth wiki!
 
 [[Example-5 View MNIST handwritten digit images]]
 
-[[Draft]]
