@@ -8,7 +8,7 @@ Welcome to the peforth wiki!
 
 [Example-3 project-k forth kernel](https://github.com/hcchengithub/project-k/wiki/Play-with-the-forth-kernel-on-python)
 
-[[Example-4 Examine a Machine-Learning exercise]]
+[[Example-4 Examine a Machine-Learning exercise]]  (*[Life demo on YouTube](https://www.youtube.com/watch?v=2lCqaeqLNM0)*)
 
 [[Example-5 View MNIST handwritten digit images]]
 
