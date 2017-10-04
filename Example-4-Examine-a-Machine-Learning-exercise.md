@@ -1,3 +1,5 @@
+*[Live demo of this article on YouTube](https://www.youtube.com/watch?v=2lCqaeqLNM0)*
+
 Let's see how peforth assists in learning a TensorFlow neural network lesson on YouTube.
 You don't need to watch it at the moment, I just let you know where it is.
 
