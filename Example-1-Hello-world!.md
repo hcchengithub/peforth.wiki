@@ -5,7 +5,7 @@ All peforth words have their help message.
         /// if help message is not enough then use /// leading lines to add comments.
         /// Both // and /// leading messages go to the last word.
 
-The first stack diagram and the // leading comment line become help messages. Stack diagram ``` ( -- ) ``` indicates that the ``` hi ``` command does not use any operand from the data stack before its execution and also does not push back anything when it finished its job.
+The first stack diagram ``` ( -- ) ``` and the // leading comment line become help messages. The stack diagram indicates that the ``` hi ``` command does not use any operand from the data stack before its execution and also does not push back anything when it finished its job. When stack diagrams appear at places other than right after a colon definition like this example they are comments.
 
     OK hi
     Hello World!!
