@@ -20,7 +20,7 @@ FORTH has two working stats, *interpret* stat and *compiling* stat. I believe th
 
 The FORTH programming language is the result of a set of words, same thing with different features, work together. In contrast to other languages, 'if', 'then' and 'else' are not reserved key words.
 
-That's all of the FORTH programming language. What not covered above are words, words, and words. You can list them by the ``` words ``` command and view their help message and comments by ``` help <word name> ``` and see their details through ``` see <word name> ```. If you want to read a book, I recommend OLPC's [Forth Lessons](http://wiki.laptop.org/go/Forth_Lessons) or many other resources recommended there. If you find words mentioned in it are not existing in peforth then you can define them by yourself. No kidding, refer to *peforth.f* to see how to build an entire FORTH system from only two beginning words.
+That's all of the FORTH programming language. What not covered above are words, words, and words. You can list them by the ``` words ``` command and view their help message and comments by ``` help <word name> ```, or just ``` help ``` to list them all, and see their details through ``` see <word name> ```. If you want to read a book, I recommend OLPC's [Forth Lessons](http://wiki.laptop.org/go/Forth_Lessons) or many other resources recommended there. If you find words mentioned in it are not existing in peforth then you can define them by yourself. No kidding, refer to *peforth.f* to see how to build an entire FORTH system from only two beginning words.
 
 #### May the FORTH be with you!
 
