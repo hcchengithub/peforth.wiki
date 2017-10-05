@@ -1,6 +1,6 @@
 Welcome to the peforth wiki!
 
-[Introduction](https://github.com/hcchengithub/peforth)
+[[Know the FORTH programming language in one page]]
 
 [[Example-1 Hello world!]]
 
