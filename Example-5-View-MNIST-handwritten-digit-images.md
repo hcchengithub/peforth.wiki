@@ -42,7 +42,7 @@ It starts with a long list of self tests like this:
 ##### 4. Type in this stragne line to jump into peforth 
 
 
-    peforth.vm.ok(loc=locals(),cmd=":> [0] inport")
+    peforth.ok(loc=locals(),cmd=":> [0] inport")
     OK
 
 Where ``` :> [0] inport ``` are 3 peforth 'words' or commands. If you know FORTH, and you want explanations of them although you don't need to, they mean: 
@@ -114,7 +114,7 @@ You can ignore all the explanations above. Copy-paste following lines all at onc
     from tensorflow.examples.tutorials.mnist import input_data
     mnist = input_data.read_data_sets('MNIST_data', one_hot=True)
     import peforth
-    peforth.vm.ok(loc=locals(),cmd=":> [0] inport")
+    peforth.ok(loc=locals(),cmd=":> [0] inport")
     py:~ import PIL.Image as image; push(image)
     value image 
     image :> new("L",(28,28)) value pic // ( -- PIL.image ) object
