@@ -597,7 +597,7 @@ the 'cast' FORTH word which is a value. Let's see it :
 
 Now it's your turn to see what ```tf.reduce_mean()``` does. 
 If you are not going to do that today, we let the program
-continue by giving ```vm.debug``` a value not 55 nor 66:
+continue by giving ```vm.debug``` a value not 55 nor 66 and then 'exit' from peforth:
 
 
     #66>
