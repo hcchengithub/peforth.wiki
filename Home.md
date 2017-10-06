@@ -13,3 +13,5 @@ Welcome to the peforth wiki!
 [[Example-5 View MNIST handwritten digit images]]
 
 [[Example-6 peforth as an assistant or a debugger]]
+
+[[Example-7 Tensorflow learners don't give up check this out]]
