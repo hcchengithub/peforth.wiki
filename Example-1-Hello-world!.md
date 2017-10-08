@@ -97,7 +97,8 @@ or only 'help' to list them all.
             Usage: "...python code..." compyle execute
     ... snip ...
 
-That's all about FORTH, at least peforth.
+Supplement to [[Know the FORTH programming language in one page]] this probably is enough to know about the basics of FORTH, at least peforth, for your debugging use.
+Let me know about your questions, by open issues to this GitHub project, to let me know where to improve the introductions. Thank you in advance!
 
 #### May the FORTH be with you!
 
