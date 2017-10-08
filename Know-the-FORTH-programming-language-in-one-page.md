@@ -1,3 +1,5 @@
+For a **programmable python debugger**, FORTH syntax is what I choose among all other shells and programming languages. Put aside to define a my-way for the purpose.
+
 FORTH is the easiest programming language. 
 
 Everything is a command in FORTH.
