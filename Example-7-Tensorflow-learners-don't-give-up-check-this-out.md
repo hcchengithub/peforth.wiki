@@ -479,7 +479,7 @@ Stupid computer! I don't think it looks like a 6 at all!
 
     v_xs :> [2] py> tuple(pop()*256) pic :: putdata(pop()) pic :: show()    
 
-And index 2 ... It's a beautiful '1' and is predected correctly. 
+And index 2 ... It's a beautiful '1' and is predicted correctly. 
 
     v_xs :> [3] py> tuple(pop()*256) pic :: putdata(pop()) pic :: show()    
 
