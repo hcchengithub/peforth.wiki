@@ -1,4 +1,4 @@
-Welcome to the peforth wiki!
+## Welcome to the peforth wiki!
 
 [[Know the FORTH programming language in one page]]
 
@@ -17,5 +17,7 @@ Welcome to the peforth wiki!
 [[Example-7 Tensorflow learners don't give up check this out]]
 
 ---
+
+## Q&A
 
 [[peforth says 'file not found' on Ubuntu]]
