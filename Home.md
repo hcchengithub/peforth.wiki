@@ -15,3 +15,7 @@ Welcome to the peforth wiki!
 [Example-6 project-k forth kernel](https://github.com/hcchengithub/project-k/wiki/Play-with-the-forth-kernel-on-python)
 
 [[Example-7 Tensorflow learners don't give up check this out]]
+
+---
+
+[[peforth says 'file not found' on Ubuntu]]
