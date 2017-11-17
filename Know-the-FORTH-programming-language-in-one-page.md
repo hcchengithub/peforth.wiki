@@ -10,7 +10,7 @@ A number, say 123, is a command that dictates FORTH to push 123 onto the FORTH d
 
 Whether the number is an integer or a float, single or double precision, or even a complex is up to the the host environment, for peforth that's python.
 
-``` + ``` is a command too that dictates FORTH to pop two operands out of the data stack and ``` + ``` them and push the result back to the data stack.
+``` + ``` is a command too that dictates FORTH to pop two operands out of the data stack and ``` + ``` them and push the result back to the data stack. As a convention, most FORTH commands consume their operands, like the ``` + ``` command mentioned here. Keep this in mind.
 
 ``` + ``` is a 'word' in FORTH. Anything in FORTH that is not a number is a 'word'.
 
@@ -18,17 +18,16 @@ The command line where you type in commands is TIB, terminal input buffer.
 
 Some words get their operands from TIB instead of from the data stack. For example ``` ." hello world! " ``` prints "hello world!" where the word ``` ." ``` is of that kind that gets its operand from the TIB.
 
-TIB can be given with an entire text file like *peforth.f* the source code that build up the entire peforth from its FORTH kernel *projectk.py* that provides only two beginning words ``` code ``` and ``` end-code ```.
+TIB can be given with an entire text file like the peforth source code *peforth.f* that build up the peforth system top on its kernel *projectk.py* that provides only two beginning words ``` code ``` and ``` end-code ```.
 
-FORTH has two working stats, *interpret* stat and *compiling* stat. I believe most of 
-our debugging usages will be only in the interpret stat so you probably never need to 
-know about the compiling stat. But it's easy! When we define a colon word like ``` : hi 
-." Hello World!" cr ; ``` between ``` : ``` and ``` ; ``` is in the compiling stat. 
-Good to know that. 
+FORTH has two working stats, *interpret* stat and *compiling* stat. I believe most of
+our debugging usages will be only in the interpret stat so you probably never need to
+know about the compiling stat. But it's easy! When we define a colon word like ``` : hi
+." Hello World!" cr ; ``` between ``` : ``` and ``` ; ``` is in the compiling stat.
 
-The FORTH programming language is the result of a set of words, same thing with different features, work together. In contrast to other languages, 'if', 'then' and 'else' are not reserved key words. They are as normal as other words.
+The FORTH programming language is the result of a set of words that work together. In contrast to other languages, 'while', 'repeat', 'if', 'then' and 'else' are not reserved key words. They are as normal as other words. Variable, constant, for-loop, object oriented, or whatever future programming language concepts, ... etc, all of them are not from FORTH but from the specific FORTH system author who defined those words that brings out such meanings.
 
-What not yet covered above are words, words, and words. You can list them by the ``` words ``` command and view their help message and comments by ``` help <word name> ```, or just ``` help ``` to list them all, and see their details through ``` see <word name> ```. We'll do exercises with words that are supposed would be used in debuggings in the next section.
+I repeat, we have covered the most important points about FORTH already except words, words, and words. You can list all peforth words by the ``` words ``` command and view their help message and comments by ``` help <word name> ```, or just ``` help ``` to list them all, and see their details through ``` see <word name> ```. We're going to do exercises with words that are supposed would be used in your debuggings in the next section.
 
 ### peforth one-liners
 
@@ -47,9 +46,8 @@ Try copy-paste this line to peforth:
        --- ---- -------- ------ ------ ---------- ---- -- -- --
     OK 123 45.6 s" abc " 0xabcd 0b0011 true false none [] "" {}
 
-``` .s ``` command dumps the data stack without removing anything. 
-As a convention, most other FORTH
-commands consume their operands, keep this in mind. 
+``` .s ``` command dumps the data stack without consuming anything.
+
 
     OK .s
           0:         123          7Bh (<class 'int'>)
@@ -83,7 +81,7 @@ represented by in-line python directly:
 
 Some peforth words are actually same thing represented by in-line python:
 
-    OK {} py> {} = . cr  \ the '=' command pops two operands 
+    OK {} py> {} = . cr  \ the '=' command pops two operands
     True                 \ compares them and pushes back a boolean
 
     OK [] py> [] = . cr
@@ -114,9 +112,9 @@ The executed results of above lines:
     OK dropall py: print('hello')
     hello
 
-        .-------------- in-line phthon, no return value
-        |               the rest of the line are all python
-        |               spaces are therefore allowed
+        .-------------- in-line phthon, no return value.
+        |               The rest of the line are all python.
+        |               Spaces are therefore allowed.
        ----
     OK py:~ print('hello world!')
     hello world!
@@ -226,19 +224,19 @@ Therefore ``` :> ``` , ``` :>~ ``` are easy now, they leave a
 return value at the TOS, top of the stack, after the execution:
 
     OK py> {'aa':11,'bb':22}   \ now tos() is {'aa':11,'bb':22}
-    OK :> ['aa'] . cr          \ equivalent to: py> pop()['aa'] 
+    OK :> ['aa'] . cr          \ equivalent to: py> pop()['aa']
     11
     OK
 
 If you find any question please open 'Issues' to the peforth GitHub.
 If you want to read a book, alough I wish that the aboves are enough
-for all python debuggings, 
+for all python debuggings,
 I recommend OLPC's
-[Forth Lessons](http://wiki.laptop.org/go/Forth_Lessons) 
-or many other resources recommended there. If you find words mentioned 
-in it are not existing in peforth then you can define them by yourself. 
-No kidding, refer to *peforth.f* to 
-see how to build an entire FORTH system from only 
+[Forth Lessons](http://wiki.laptop.org/go/Forth_Lessons)
+or many other resources recommended there. If you find words mentioned
+in it are not existing in peforth then you can define them by yourself.
+No kidding, refer to *peforth.f* to
+see how to build an entire FORTH system from only
 two beginning words ``` code ``` and ``` end-code ```, indeed FORTH
 is the easiest programming language ever.
 
