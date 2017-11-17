@@ -38,7 +38,7 @@ Try copy-paste this line to peforth:
 
       integer
         |         string                  boolean
-        |           |    hex decimal        |       .---- pyhon's "bothing"
+        |           |    hex decimal        |       .---- pyhon's "nothing"
         |  float    |       |               |       |  .---- array or list
         |    |      |       |    binary     |       |  |  .--- null string
         |    |      |       |      |        |       |  |  |  .-- dict or set
