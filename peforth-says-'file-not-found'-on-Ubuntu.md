@@ -1,3 +1,7 @@
+## This problems has been solved since v1.14 
+
+The `site` module provides site.PREFIXES that is the key information I need to fix this problem. See `__init_.py`. 
+
 ## The workaround
 
 After ```pip3 install peforth``` if peforth makes ```"file not found"``` error on your Ubuntu, the solution is: manually copy all files in ```~/.local/lib/site-packages/peforth``` to ```~/.local/lib/python3.5/site-packages/peforth``` then it will work. Do this again for an upgrade.
