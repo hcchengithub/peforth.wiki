@@ -6,7 +6,7 @@
 
 [[Example-2 inline python]]
 
-[[Example-3 peforth as an assistant or a debugger]]
+[Example-3 peforth magic command for jupyter notebook ](https://notebooks.azure.com/hcchen5600/libraries/pmcjn/html/peforth%20magic%20command%20on%20jupyter%20notebook.ipynb) 
 
 [[Example-4 Examine a Machine-Learning exercise]]  (*[Live demo on YouTube](https://www.youtube.com/watch?v=2lCqaeqLNM0)*)
 
@@ -16,8 +16,8 @@
 
 [[Example-7 Tensorflow learners don't give up check this out]]
 
+[[Example-8 peforth as an assistant or a debugger]]
+
 ---
 
 ## Q&A
-
-[[peforth says 'file not found' on Ubuntu]]
