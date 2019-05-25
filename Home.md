@@ -1,7 +1,7 @@
 ## Welcome to the peforth wiki!
 
 [[Know the FORTH programming language in one page]]<br>
-Also (will be) on [the Forth Magazine, 2019-Aug](https://wiki.forth-ev.de/doku.php/vd-archiv) in German.
+Also (will be) on [the Forth Magazine, 2019-Aug](https://wiki.forth-ev.de/doku.php/vd-archiv), Germany.
 
 [[Example-1 Hello world!]]
 
@@ -17,7 +17,7 @@ Also (will be) on [the Forth Magazine, 2019-Aug](https://wiki.forth-ev.de/doku.p
 
 [[Example-7 Tensorflow learners don't give up check this out]]
 
-[[Example-8 peforth as an assistant or a debugger]]
+peforth supports Jupyter notebooks better and better therefore newer articles can be found in the `notebook` directory of this project.
 
 ---
 
