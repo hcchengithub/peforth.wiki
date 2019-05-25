@@ -1,7 +1,7 @@
 ## Welcome to the peforth wiki!
 
 [[Know the FORTH programming language in one page]]<br>
-Also (will be) on [the Forth Magazine, 2019-Aug](https://wiki.forth-ev.de/doku.php/vd-archiv), Germany.
+Also (will be) on [the Forth Magazine](https://forth-ev.de), [2019-Aug](https://wiki.forth-ev.de/doku.php/vd-archiv), Germany.
 
 [[Example-1 Hello world!]]
 
