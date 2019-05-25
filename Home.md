@@ -1,5 +1,7 @@
 ## Welcome to the peforth wiki!
 
+peforth supports Jupyter notebooks better and better therefore newer articles can be found in the `notebook` directory of this project. They can be opened by web browsers on GitHub.com directly. Please switch to 'develop' branch (instead of the 'master' by default) because I don't make master releases very often.
+
 [[Know the FORTH programming language in one page]]<br>
 Also (will be) on [the Forth Magazine](https://forth-ev.de), [2019-Aug](https://wiki.forth-ev.de/doku.php/vd-archiv), Germany.
 
@@ -16,8 +18,6 @@ Also (will be) on [the Forth Magazine](https://forth-ev.de), [2019-Aug](https://
 [Example-6 project-k forth kernel](https://github.com/hcchengithub/project-k/wiki/Play-with-the-forth-kernel-on-python)
 
 [[Example-7 Tensorflow learners don't give up check this out]]
-
-peforth supports Jupyter notebooks better and better therefore newer articles can be found in the `notebook` directory of this project.
 
 ---
 
