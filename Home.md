@@ -9,7 +9,7 @@ Also (will be) on [the Forth Magazine](https://forth-ev.de), [2019-Aug](https://
 
 [[Example-2 inline python]]
 
-[Example-3 peforth magic command for jupyter notebook (Azure notebook)](https://notebooks.azure.com/hcchen5600/libraries/pmcjn/html/peforth%20magic%20command%20on%20jupyter%20notebook.ipynb) or [nbviewer](http://nbviewer.jupyter.org/github/hcchengithub/peforth/blob/master/notebook/peforth%20magic%20command%20on%20jupyter%20notebook.ipynb)
+[Example-3 peforth magic command for jupyter notebook (Azure notebook)](https://notebooks.azure.com/hcchen1471/projects/pmcjn)
 
 [[Example-4 Examine a Machine-Learning exercise]]  (*[Live demo on YouTube](https://www.youtube.com/watch?v=2lCqaeqLNM0)*)
 
