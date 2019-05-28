@@ -25,7 +25,8 @@ Also (will be) on [the Forth Magazine](https://forth-ev.de), [2019-Aug](https://
 
 [peforth helps to understand python Decorator](https://github.com/hcchengithub/peforth/blob/master/notebook/peforth%20helps%20to%20understand%20python%20Decorator/peforth%20helps%20to%20understand%20python%20Decorator.ipynb)
 
-[Study 'Genetic Algorithm Implementation in Python' with helps from peforth](https://github.com/hcchengithub/GeneticAlgorithmPython/blob/master/Genetic%20Algorithm%20Implementation%20in%20Python.ipynb)
+[Study "Genetic Algorithm Implementation in Python" with helps of peforth](https://github.com/hcchengithub/GeneticAlgorithmPython/blob/master/Genetic%20Algorithm%20Implementation%20in%20Python.ipynb)
+
 ---
 
 ## Q&A
