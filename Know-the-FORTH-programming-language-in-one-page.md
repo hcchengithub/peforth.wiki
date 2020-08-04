@@ -25,9 +25,9 @@ our debugging usages will be only in the interpret stat so you probably never ne
 know about the compiling stat. But it's easy! When we define a colon word like ``` : hi
 ." Hello World!" cr ; ``` between ``` : ``` and ``` ; ``` is in the compiling stat.
 
-The FORTH programming language is the result of a set of words that work together. In contrast to other languages, 'while', 'repeat', 'if', 'then' and 'else' are not reserved key words. They are as normal as other words. Variable, constant, for-loop, object oriented, or whatever future programming language concepts, ... etc, all of them are not from FORTH but from the specific FORTH system author who defined those words that brings out such meanings.
+The FORTH programming language is the result of a set of words that work together. In contrast to other languages, 'while', 'repeat', 'if', 'then' and 'else' are not reserved words. They are as normal as other words. Variable, constant, for-loop, object oriented, or whatever future programming language concepts, ... etc, all of them are not from FORTH but from the specific FORTH system author who defined those words that bring out such meanings.
 
-I repeat, we have covered the most important points about FORTH already except words, words, and words. You can list all peforth words by the ``` words ``` command and view their help message and comments by ``` help <word name> ```, or just ``` help ``` to list them all, and see their details through ``` see <word name> ```. We're going to do exercises with words that are supposed would be used in your debuggings in the next section.
+We have covered the most important points about FORTH already except words, words, and words. You can list all peforth words by the ``` words ``` command and view their help message and comments by ``` help <word name> ```, or just ``` help ``` to list them all, and see their details through ``` see <word name> ```. We're going to do exercises with words that are supposed would be used in your debuggings in the next section.
 
 ### peforth one-liners
 
